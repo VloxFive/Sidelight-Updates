@@ -12,6 +12,11 @@ Sidelight controls your Mac by text or voice from the menu bar. The app is in En
 2. The app is not checked by Apple, so macOS blocks the first launch. If you trust the source:
    System Settings › Privacy & Security › at the very bottom “Open Anyway”.
 
+3. Simple commands work right away. For everything else choose an AI under Settings › AI: Claude, ChatGPT, Gemini, Grok, DeepSeek,
+   Perplexity or Muse with your own API key, or the free local AI without a key.
+   A chat subscription such as ChatGPT Plus normally does not include API access; the settings link to each provider’s key page.
+   So far only Claude and the local AI have been tested with real use; the other providers were built from their documentation.
+
 From version 0.5 on, Sidelight tells you about new versions itself and installs them when you click.
 Replace older versions with the new one by hand once.
 
@@ -28,6 +33,11 @@ Sidelight steuert deinen Mac per Text oder Sprache aus der Menüleiste. Die App 
 1. `Sidelight.dmg` laden und öffnen, dann Sidelight auf „Applications“ (Programme) ziehen und dort starten.
 2. Die App ist nicht von Apple geprüft, deshalb blockiert macOS den ersten Start. Wenn du der Quelle vertraust:
    Systemeinstellungen › Datenschutz & Sicherheit › ganz unten „Dennoch öffnen“.
+
+3. Einfache Befehle gehen sofort. Für alles andere unter Einstellungen › KI einen Anbieter wählen: Claude, ChatGPT, Gemini, Grok,
+   DeepSeek, Perplexity oder Muse mit eigenem API-Key, oder die kostenlose lokale KI ohne Key.
+   Ein Chat-Abo wie ChatGPT Plus enthält normalerweise keinen API-Zugang; die Einstellungen verlinken die Key-Seite jedes Anbieters.
+   Im echten Einsatz getestet sind bisher nur Claude und die lokale KI, die anderen sind nach ihrer Dokumentation gebaut.
 
 Ab Version 0.5 meldet Sidelight neue Versionen selbst und installiert sie nach deinem Klick.
 Ältere Versionen einmal von Hand durch die neue ersetzen.
