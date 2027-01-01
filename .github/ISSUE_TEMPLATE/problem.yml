@@ -1,0 +1,35 @@
+name: Problem or idea / Problem oder Idee
+description: Something does not work, or you have a suggestion. / Etwas geht nicht, oder du hast einen Vorschlag.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Please leave out API keys, passwords, phone numbers and private texts, also in screenshots.
+        Diese Seite ist öffentlich. Bitte keine API-Keys, Passwörter, Telefonnummern und privaten Texte, auch nicht auf Screenshots.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? / Was ist passiert, und was hast du erwartet?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated? / Wie lässt es sich wiederholen?
+  - type: input
+    id: version
+    attributes:
+      label: MacKnife version / Version von MacKnife
+      description: Settings › Updates / Einstellungen › Updates
+    validations: { required: true }
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac / macOS-Version und Mac
+      placeholder: macOS 26.2, MacBook Air M3
+    validations: { required: true }
+  - type: dropdown
+    id: ai
+    attributes:
+      label: AI provider / KI-Anbieter
+      options: [None / Keiner, Claude, Local AI / Lokale KI, ChatGPT, Gemini, Grok, DeepSeek, Perplexity, Muse]
+    validations: { required: true }
